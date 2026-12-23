@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne",
+  "description": "A modern dark-mode AI image generator with prompt enhancement, style presets, and persistent IndexedDB gallery storage powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
